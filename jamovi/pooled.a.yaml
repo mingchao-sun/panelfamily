@@ -1,0 +1,72 @@
+name: pooled
+title: Pooled OLS
+jas: '1.2'
+version: 1.0.0
+menuGroup: Panel
+menuSubgroup: Estimation
+menuTitle: Pooled OLS
+menuSubtitle: Pooled regression with robust or cluster-robust errors
+options:
+- name: data
+  type: Data
+- name: unit
+  title: Unit (entity)
+  type: Variable
+  permitted:
+  - numeric
+  - factor
+  - id
+- name: time
+  title: Time
+  type: Variable
+  permitted:
+  - numeric
+  - factor
+  - id
+- name: dep
+  title: Dependent variable
+  type: Variable
+  permitted:
+  - numeric
+- name: covs
+  title: Regressors
+  type: Variables
+  permitted:
+  - numeric
+- name: weights
+  title: Weights (optional)
+  type: Variable
+  permitted:
+  - numeric
+- name: timeFE
+  title: Time fixed effects
+  type: Bool
+  default: false
+- name: se
+  title: Standard errors
+  type: List
+  options:
+  - name: classical
+    title: Classical
+  - name: HC0
+    title: Robust (HC0)
+  - name: HC1
+    title: Robust (HC1)
+  - name: HC2
+    title: Robust (HC2)
+  - name: HC3
+    title: Robust (HC3)
+  - name: clusterUnit
+    title: Clustered by unit
+  - name: clusterTime
+    title: Clustered by time
+  - name: clusterTwoway
+    title: Two-way clustered (unit and time)
+  default: classical
+- name: ciWidth
+  title: Confidence level (%)
+  type: Number
+  default: 95
+  min: 50
+  max: 99.9
+...

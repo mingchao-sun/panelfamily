@@ -1,0 +1,574 @@
+{
+    "code": "ja",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "ja",
+                "plural_forms": "nplurals=2; plural=(n!=1);"
+            },
+            "60 firms observed for 12 years (2011-2022). Unit firm, time year. y depends on x1 and x2 and on a firm effect that is correlated with x1.": [
+                "企業60社を12年間（2011〜2022年）観測したデータ。単位は firm、時点は year。y は x1 と x2、および x1 と相関する企業効果に依存する。"
+            ],
+            "Adjusted R²": [
+                "自由度調整済み R²"
+            ],
+            "Average periods per unit": [
+                "単位あたりの平均期間数"
+            ],
+            "Balance, gaps and within and between variation": [
+                "バランス、欠測期間、組内・組間の変動"
+            ],
+            "Between R²": [
+                "組間 R²"
+            ],
+            "Between SD": [
+                "組間標準偏差"
+            ],
+            "Breusch-Pagan LM test (pooled OLS)": [
+                "Breusch-Pagan LM 検定（プール OLS）"
+            ],
+            "Breusch-Pagan LM, Wooldridge serial correlation, Hausman and Mundlak": [
+                "Breusch-Pagan LM、Wooldridge 系列相関、Hausman、Mundlak"
+            ],
+            "Classical": [
+                "古典的"
+            ],
+            "Clustered by time": [
+                "時点によるクラスター"
+            ],
+            "Clustered by unit": [
+                "単位によるクラスター"
+            ],
+            "Coefficients": [
+                "係数"
+            ],
+            "Coefficients by Estimator": [
+                "推定量別の係数"
+            ],
+            "Compare Estimators": [
+                "推定量の比較"
+            ],
+            "Compare Panel Estimators": [
+                "パネル推定量の比較"
+            ],
+            "Component": [
+                "成分"
+            ],
+            "Confidence level (%)": [
+                "信頼水準（%）"
+            ],
+            "Dependent variable": [
+                "従属変数"
+            ],
+            "Dependent Variable": [
+                "従属変数"
+            ],
+            "df": [
+                "df"
+            ],
+            "df1": [
+                "df1"
+            ],
+            "df2": [
+                "df2"
+            ],
+            "Effects": [
+                "効果"
+            ],
+            "Effects tested": [
+                "検定する効果"
+            ],
+            "Estimate": [
+                "推定値"
+            ],
+            "Estimation": [
+                "推定"
+            ],
+            "F Test for the Effects": [
+                "効果の F 検定"
+            ],
+            "Fixed Effects": [
+                "固定効果"
+            ],
+            "Forest plot": [
+                "フォレストプロット"
+            ],
+            "Forest Plot of the Coefficients": [
+                "係数のフォレストプロット"
+            ],
+            "Gaps and Single-Period Units": [
+                "欠測期間と単一期間の単位"
+            ],
+            "Groupwise heteroskedasticity (modified Wald, fixed effects)": [
+                "グループ別の不均一分散（修正 Wald、固定効果）"
+            ],
+            "Hausman test (classical, fixed vs random effects)": [
+                "Hausman 検定（古典的、固定効果対変量効果）"
+            ],
+            "Inference": [
+                "推測"
+            ],
+            "Item": [
+                "項目"
+            ],
+            "Lower": [
+                "下限"
+            ],
+            "Max": [
+                "最大"
+            ],
+            "Mean": [
+                "平均"
+            ],
+            "Min": [
+                "最小"
+            ],
+            "Model": [
+                "モデル"
+            ],
+            "Models": [
+                "モデル"
+            ],
+            "Mundlak robust Hausman test (clustered by unit)": [
+                "Mundlak 頑健 Hausman 検定（単位によるクラスター）"
+            ],
+            "Mundlak Terms (Unit Means of the Regressors)": [
+                "Mundlak 項（説明変数の単位平均）"
+            ],
+            "Observations": [
+                "観測数"
+            ],
+            "Overall R²": [
+                "全体 R²"
+            ],
+            "Panel": [
+                "パネル"
+            ],
+            "Panel data econometrics: panel structure and variation, pooled OLS, fixed effects (unit and two-way) with robust and cluster-robust errors. Random effects (Swamy-Arora GLS), specification tests (Breusch-Pagan, Wooldridge, Hausman, Mundlak), and a comparison of the three estimators.": [
+                "パネルデータの計量経済学：パネル構造と変動、プール OLS、単位および二元の固定効果（頑健および聚類頑健な標準誤差）、変量効果（Swamy-Arora の GLS）、仕様検定（Breusch-Pagan、Wooldridge、Hausman、Mundlak）、3 つの推定量の比較。"
+            ],
+            "Panel Data Family": [
+                "パネルデータファミリー"
+            ],
+            "Panel Structure": [
+                "パネル構造"
+            ],
+            "Panel Structure and Variation": [
+                "パネル構造と変動"
+            ],
+            "Parameters": [
+                "パラメータ"
+            ],
+            "Pooled OLS": [
+                "プール OLS"
+            ],
+            "Pooled OLS, fixed and random effects side by side with a forest plot": [
+                "プール OLS、固定効果、変量効果を並べ、フォレストプロットを付ける"
+            ],
+            "Pooled regression with robust or cluster-robust errors": [
+                "頑健または聚類頑健な標準誤差によるプール回帰"
+            ],
+            "Preliminary": [
+                "予備分析"
+            ],
+            "R²": [
+                "R²"
+            ],
+            "Random Effects": [
+                "変量効果"
+            ],
+            "Regressors": [
+                "説明変数"
+            ],
+            "Residual df": [
+                "残差の自由度"
+            ],
+            "Residual SD": [
+                "残差の標準偏差"
+            ],
+            "Robust (HC0)": [
+                "頑健（HC0）"
+            ],
+            "Robust (HC1)": [
+                "頑健（HC1）"
+            ],
+            "Robust (HC2)": [
+                "頑健（HC2）"
+            ],
+            "Robust (HC3)": [
+                "頑健（HC3）"
+            ],
+            "SD": [
+                "標準偏差"
+            ],
+            "SE": [
+                "標準誤差"
+            ],
+            "Simulated panel (balanced)": [
+                "シミュレーションパネル（バランス型）"
+            ],
+            "Simulated panel (unbalanced)": [
+                "シミュレーションパネル（非バランス型）"
+            ],
+            "Specification Tests": [
+                "仕様検定"
+            ],
+            "Standard errors": [
+                "標準誤差"
+            ],
+            "Statistic": [
+                "統計量"
+            ],
+            "Swamy-Arora": [
+                "Swamy-Arora"
+            ],
+            "Swamy-Arora GLS with robust or cluster-robust errors": [
+                "頑健または聚類頑健な標準誤差を伴う Swamy-Arora GLS"
+            ],
+            "Term": [
+                "項"
+            ],
+            "Test": [
+                "検定"
+            ],
+            "Tests": [
+                "検定"
+            ],
+            "The balanced panel with about 15% of the rows removed at random; firm 7 is observed in 2011-2013 only.": [
+                "バランス型パネルから約15%の行をランダムに削除したもの。firm 7 は 2011〜2013 年のみ観測。"
+            ],
+            "Time": [
+                "時点"
+            ],
+            "Time effects": [
+                "時点効果"
+            ],
+            "Time fixed effects": [
+                "時点固定効果"
+            ],
+            "Two-way clustered (unit and time)": [
+                "二元クラスター（単位と時点）"
+            ],
+            "Unit (entity)": [
+                "単位（個体）"
+            ],
+            "Unit and time effects (two-way)": [
+                "単位効果と時点効果（二元）"
+            ],
+            "Unit effects": [
+                "単位効果"
+            ],
+            "Units": [
+                "単位数"
+            ],
+            "Upper": [
+                "上限"
+            ],
+            "Value": [
+                "値"
+            ],
+            "Variable": [
+                "変数"
+            ],
+            "Variables": [
+                "変数"
+            ],
+            "Variance components": [
+                "分散成分"
+            ],
+            "Variance Components": [
+                "分散成分"
+            ],
+            "Variation of the Variables": [
+                "変数の変動"
+            ],
+            "Wald χ²": [
+                "Wald χ²"
+            ],
+            "Wallace-Hussain": [
+                "Wallace-Hussain"
+            ],
+            "Weights (optional)": [
+                "重み（任意）"
+            ],
+            "Within estimator with unit or two-way effects and F test": [
+                "単位または二元効果による組内推定量と F 検定"
+            ],
+            "Within R²": [
+                "組内 R²"
+            ],
+            "Within SD": [
+                "組内標準偏差"
+            ],
+            "Wooldridge test for serial correlation (fixed effects)": [
+                "Wooldridge 系列相関検定（固定効果）"
+            ],
+            "%s%% Confidence Interval": [
+                "%s%% 信頼区間"
+            ],
+            "Intercept": [
+                "切片"
+            ],
+            "Standard errors are clustered by unit (%d clusters); t tests use %d degrees of freedom.": [
+                "標準誤差は単位でクラスター化（%d クラスター）。t 検定の自由度は %d。"
+            ],
+            "Standard errors are clustered by period (%d clusters); t tests use %d degrees of freedom.": [
+                "標準誤差は時点でクラスター化（%d クラスター）。t 検定の自由度は %d。"
+            ],
+            "Standard errors are two-way clustered by unit and period; t tests use %d degrees of freedom (the smaller number of clusters, less one).": [
+                "標準誤差は単位と時点による二元クラスター。t 検定の自由度は %d（クラスター数の小さい方から 1 を引いた値）。"
+            ],
+            "Select the unit variable.": [
+                "単位変数を選択してください。"
+            ],
+            "Select the time variable.": [
+                "時点変数を選択してください。"
+            ],
+            "The weights must be positive.": [
+                "重みは正の値でなければなりません。"
+            ],
+            "No complete observations: check the unit, time and analysis variables.": [
+                "完全な観測がありません。単位、時点、分析変数を確認してください。"
+            ],
+            "Unit '%s' has more than one row in period '%s'. Each unit may appear only once in each period.": [
+                "単位 '%s' は期間 '%s' に複数の行があります。各単位は各期間に 1 回だけ現れる必要があります。"
+            ],
+            "The two-way within transformation did not converge. Check that every unit and every period has observations.": [
+                "二元の組内変換が収束しませんでした。すべての単位と期間に観測があるか確認してください。"
+            ],
+            "Weights are not supported with two-way fixed effects in this version.": [
+                "このバージョンでは二元固定効果で重みは使えません。"
+            ],
+            "'%s' does not vary within the groups defined by the fixed effects, so it cannot be estimated with them.": [
+                "'%s' は固定効果で定義される群の中で変動しないため、これらの効果と一緒には推定できません。"
+            ],
+            "The regressors are collinear: remove one of them.": [
+                "説明変数に多重共線性があります。いずれかを除いてください。"
+            ],
+            "Too few observations for this model.": [
+                "このモデルには観測数が少なすぎます。"
+            ],
+            "Too few observations for random effects.": [
+                "変量効果モデルには観測数が少なすぎます。"
+            ],
+            "Too few consecutive periods to test for serial correlation.": [
+                "系列相関を検定するための連続した期間が少なすぎます。"
+            ],
+            "A regressor does not vary within units, so the Mundlak test cannot be computed.": [
+                "説明変数の中に単位内で変動しないものがあるため、Mundlak 検定を計算できません。"
+            ],
+            "The estimated idiosyncratic variance is not positive; the random effects model cannot be estimated.": [
+                "推定された特異分散が正になりません。変量効果モデルは推定できません。"
+            ],
+            "The dependent variable cannot also be a regressor.": [
+                "従属変数を説明変数に同時に含めることはできません。"
+            ],
+            "Select at least one regressor.": [
+                "説明変数を少なくとも 1 つ選択してください。"
+            ],
+            "Unit effects (given the time effects)": [
+                "単位効果（時点効果を所与として）"
+            ],
+            "%d row(s) with a missing value were left out.": [
+                "欠測値を含む %d 行を除外しました。"
+            ],
+            "%d unit(s) observed in one period were dropped (%d row(s)); they carry no information for the unit effects.": [
+                "1 期間だけ観測された単位 %d 件（%d 行）を除外しました。単位効果の推定には情報がないためです。"
+            ],
+            "The intercept is absorbed by the fixed effects and is not reported.": [
+                "切片は固定効果に吸収され、報告しません。"
+            ],
+            "Weighted within estimator: the weights are applied within each unit.": [
+                "重み付き組内推定量：重みは各単位の内側で適用されます。"
+            ],
+            "Fixed effects (unit)": [
+                "固定効果（単位）"
+            ],
+            "Random effects": [
+                "変量効果"
+            ],
+            "Fixed effects": [
+                "固定効果"
+            ],
+            "The comparison needs at least two units.": [
+                "比較には少なくとも 2 つの単位が必要です。"
+            ],
+            "R²: overall for pooled OLS and random effects, within for fixed effects.": [
+                "R²：プール OLS と変量効果は全体、固定効果は組内の値です。"
+            ],
+            "The fixed effects model does not report an intercept (it is absorbed by the unit effects).": [
+                "固定効果モデルは切片を報告しません（単位効果に吸収されるため）。"
+            ],
+            "Hausman test (classical covariances): χ² = %.2f, df = %d, p = %s.": [
+                "Hausman 検定（古典的共分散）：χ² = %.2f、df = %d、p = %s。"
+            ],
+            "Hausman test (classical covariances): |χ²| = %.2f, df = %d, p = %s. The difference of the covariance matrices is not positive definite, so read this result with care.": [
+                "Hausman 検定（古典的共分散）：|χ²| = %.2f、df = %d、p = %s。共分散行列の差が正定値ではないため、結果の解釈には注意してください。"
+            ],
+            "Coefficient": [
+                "係数"
+            ],
+            "Coefficients with %s%% confidence intervals": [
+                "係数と %s%% 信頼区間"
+            ],
+            "Units (N)": [
+                "単位数（N）"
+            ],
+            "Distinct periods": [
+                "期間の種類数"
+            ],
+            "First period": [
+                "最初の期間"
+            ],
+            "Last period": [
+                "最後の期間"
+            ],
+            "Observations used": [
+                "使用した観測数"
+            ],
+            "Fewest periods per unit": [
+                "単位あたりの最少期間数"
+            ],
+            "Most periods per unit": [
+                "単位あたりの最多期間数"
+            ],
+            "Balanced panel": [
+                "バランス型パネル"
+            ],
+            "Unit-period cells missing": [
+                "欠測している単位・期間のセル数"
+            ],
+            "Units with gaps": [
+                "欠測期間のある単位数"
+            ],
+            "Units observed in one period": [
+                "1 期間のみ観測された単位数"
+            ],
+            "Rows dropped (missing values)": [
+                "除外した行数（欠測値）"
+            ],
+            "Yes": [
+                "はい"
+            ],
+            "No": [
+                "いいえ"
+            ],
+            "No unit has missing periods between its first and last period.": [
+                "最初と最後の期間の間に欠測期間がある単位はありません。"
+            ],
+            "missing period(s)": [
+                "欠測期間"
+            ],
+            "%d unit(s) have missing periods. The first %d are listed:": [
+                "欠測期間のある単位が %d 件あります。先頭 %d 件を示します："
+            ],
+            "%d row(s) with a missing value in the unit, time or analysis variables were left out.": [
+                "単位、時点、分析変数のいずれかに欠測値がある %d 行を除外しました。"
+            ],
+            "The panel is unbalanced. Fixed effects and random effects estimators use the available observations.": [
+                "パネルは非バランス型です。固定効果と変量効果の推定量は利用可能な観測を使います。"
+            ],
+            "%d unit(s) are observed in one period only. They contribute nothing to the unit effects.": [
+                "1 期間のみ観測された単位が %d 件あります。これらは単位効果に寄与しません。"
+            ],
+            "Weighted least squares: the weights multiply each squared residual.": [
+                "重み付き最小二乗法：重みは各二乗残差に掛けられます。"
+            ],
+            "Time fixed effects are included (%d dummies); their coefficients are not shown.": [
+                "時点固定効果を含めています（ダミー %d 個）。その係数は表示しません。"
+            ],
+            "Breusch-Pagan LM test: period effects (χ²)": [
+                "Breusch-Pagan LM 検定：時点効果（χ²）"
+            ],
+            "Breusch-Pagan LM test: unit and period effects (χ²)": [
+                "Breusch-Pagan LM 検定：単位効果と時点効果（χ²）"
+            ],
+            "Breusch-Pagan LM test: unit effects (χ²)": [
+                "Breusch-Pagan LM 検定：単位効果（χ²）"
+            ],
+            "Honda test: period effects (z, one-sided)": [
+                "Honda 検定：時点効果（z、片側）"
+            ],
+            "Honda test: unit and period effects (z, one-sided)": [
+                "Honda 検定：単位効果と時点効果（z、片側）"
+            ],
+            "Honda test: unit effects (z, one-sided)": [
+                "Honda 検定：単位効果（z、片側）"
+            ],
+            "Groupwise heteroskedasticity, modified Wald (χ²)": [
+                "グループ別の不均一分散、修正 Wald（χ²）"
+            ],
+            "Hausman test, classical covariances (χ²)": [
+                "Hausman 検定、古典的共分散（χ²）"
+            ],
+            "Mundlak robust Hausman test, clustered by unit (χ²)": [
+                "Mundlak 頑健 Hausman 検定、単位によるクラスター（χ²）"
+            ],
+            "The tests need at least two units.": [
+                "検定には少なくとも 2 つの単位が必要です。"
+            ],
+            "The LM tests use the pooled OLS residuals of %d observations in %d groups.": [
+                "LM 検定は、%d 件の観測（%d 群）のプール OLS 残差を用います。"
+            ],
+            "Modified Wald test (Greene, 2000, as in Stata xttest3): H0 is one error variance for all units. With few periods per unit it tends to reject too often, so read a rejection with care.": [
+                "修正 Wald 検定（Greene, 2000、Stata の xttest3 と同じ式）：H0 はすべての単位で誤差分散が等しいこと。単位あたりの期間数が少ないと、棄却されやすくなります。"
+            ],
+            "Serial correlation: estimated first-order coefficient %.3f against %.3f under the null (%d consecutive pairs).": [
+                "系列相関：推定された一次係数は %.3f、帰無仮説の下での値は %.3f（連続する組 %d 組）。"
+            ],
+            "The difference of the covariance matrices of the fixed and random effects estimators is not positive definite, so the statistic uses its absolute value (as in plm). Read it with care and rely on the Mundlak test.": [
+                "固定効果と変量効果の推定量の共分散行列の差が正定値ではないため、統計量は絶対値を用います（plm と同じ）。解釈には注意し、Mundlak 検定を重視してください。"
+            ],
+            "H0: the random effects estimator is consistent. The test is robust to heteroskedasticity and serial correlation; it rejects when the unit means of the regressors have non-zero coefficients.": [
+                "H0：変量効果推定量は一致的である。この検定は不均一分散と系列相関に頑健で、説明変数の単位平均の係数がゼロでないときに棄却されます。"
+            ],
+            "Idiosyncratic SD (σν)": [
+                "個別誤差の標準偏差（σν）"
+            ],
+            "Unit effect SD (σμ)": [
+                "単位効果の標準偏差（σμ）"
+            ],
+            "Share of variance from unit effects (ρ)": [
+                "単位効果が占める分散の割合（ρ）"
+            ],
+            "Smallest θ across units": [
+                "単位間の最小 θ"
+            ],
+            "Largest θ across units": [
+                "単位間の最大 θ"
+            ],
+            "Random effects needs at least two units.": [
+                "変量効果には少なくとも 2 つの単位が必要です。"
+            ],
+            "Variance components by Wallace-Hussain (quadratic forms of the pooled OLS residuals).": [
+                "分散成分は Wallace-Hussain 法（プール OLS 残差の二次形式）で推定しています。"
+            ],
+            "Variance components by Swamy-Arora (within and between residuals).": [
+                "分散成分は Swamy-Arora 法（組内・組間残差）で推定しています。"
+            ],
+            "Units observed in one period are kept: they inform the between variation, which the random effects estimator uses.": [
+                "1 期間のみ観測された単位は残しています。組間変動に情報を与え、変量効果推定量はこれを使います。"
+            ],
+            "The estimated unit-effect variance was negative and is set to zero, so the random effects estimator equals pooled OLS. Compare the Hausman and Mundlak tests with care.": [
+                "推定された単位効果の分散が負だったため、ゼロとしています。そのため変量効果推定量はプール OLS と一致します。Hausman 検定と Mundlak 検定は慎重に比較してください。"
+            ],
+            "The Wald test is the joint test that all slopes are zero; the statistic uses the chosen standard errors.": [
+                "Wald 検定はすべての傾きがゼロであるという同時検定です。統計量は選択した標準誤差を用います。"
+            ],
+            "Wooldridge test, within residuals (F)": [
+                "Wooldridge 検定、within 残差（F）"
+            ],
+            "Wooldridge test, first-difference residuals as in xtserial (F)": [
+                "Wooldridge 検定、xtserial と同じ一階差分残差（F）"
+            ],
+            "First-difference form (as Stata xtserial, Drukker 2003): estimated coefficient %.3f against -0.5 under the null (%d consecutive pairs). The within form above uses the within residuals and the null -1/(T-1); the two statistics are different tests of the same hypothesis and need not agree.": [
+                "一階差分形式（Stata xtserial、Drukker 2003 と同じ）：推定係数は %.3f、帰無仮説の下では -0.5（連続する組 %d 組）。上の within 形式は within 残差と帰無値 -1/(T-1) を用います。両者は同じ仮説の異なる検定で、結果が一致するとは限りません。"
+            ],
+            "%d unit(s) observed in one period were dropped (%d row(s)) so that the heteroskedasticity, Wooldridge and Mundlak tests use the same sample. The Breusch-Pagan and Hausman tests use all observations.": [
+                "異分散・Wooldridge・Mundlak の検定で同じ標本を使うため、1 期間だけ観測された単位 %d 件（%d 行）を除外しました。Breusch-Pagan と Hausman の検定は全観測を使います。"
+            ]
+        }
+    }
+}

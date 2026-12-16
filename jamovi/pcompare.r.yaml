@@ -1,0 +1,86 @@
+name: pcompare
+title: Compare Panel Estimators
+jrs: '1.1'
+items:
+- name: fit
+  title: Models
+  type: Table
+  rows: 0
+  refs:
+  - panelfamily
+  columns:
+  - name: model
+    title: Model
+    type: text
+  - name: n
+    title: Observations
+    type: integer
+  - name: units
+    title: Units
+    type: integer
+  - name: r2
+    title: R²
+    type: number
+  - name: sigma
+    title: Residual SD
+    type: number
+  clearWith:
+  - unit
+  - time
+  - dep
+  - covs
+  - se
+  - ciWidth
+- name: compare
+  title: Coefficients by Estimator
+  type: Table
+  rows: 0
+  refs:
+  - panelfamily
+  - wooldridge2010
+  columns:
+  - name: term
+    title: Term
+    type: text
+  - name: pEst
+    title: Estimate
+    type: number
+  - name: pSe
+    title: SE
+    type: number
+  - name: fEst
+    title: Estimate
+    type: number
+  - name: fSe
+    title: SE
+    type: number
+  - name: rEst
+    title: Estimate
+    type: number
+  - name: rSe
+    title: SE
+    type: number
+  clearWith:
+  - unit
+  - time
+  - dep
+  - covs
+  - se
+  - ciWidth
+- name: forest
+  title: Forest Plot of the Coefficients
+  type: Image
+  width: 640
+  height: 380
+  renderFun: .plotForest
+  visible: (plot)
+  refs:
+  - panelfamily
+  clearWith:
+  - unit
+  - time
+  - dep
+  - covs
+  - se
+  - ciWidth
+...

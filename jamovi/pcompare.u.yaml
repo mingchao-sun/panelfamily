@@ -1,0 +1,59 @@
+name: pcompare
+title: Compare Panel Estimators
+jus: '3.0'
+stage: 0
+compilerMode: tame
+children:
+- type: VariableSupplier
+  persistentItems: false
+  permitted:
+  - numeric
+  - factor
+  - id
+  stretchFactor: 1
+  children:
+  - type: TargetLayoutBox
+    label: Unit (entity)
+    children:
+    - type: VariablesListBox
+      name: unit
+      isTarget: true
+      maxItemCount: 1
+  - type: TargetLayoutBox
+    label: Time
+    children:
+    - type: VariablesListBox
+      name: time
+      isTarget: true
+      maxItemCount: 1
+  - type: TargetLayoutBox
+    label: Dependent Variable
+    children:
+    - type: VariablesListBox
+      name: dep
+      isTarget: true
+      maxItemCount: 1
+  - type: TargetLayoutBox
+    label: Regressors
+    children:
+    - type: VariablesListBox
+      name: covs
+      isTarget: true
+- type: CollapseBox
+  label: Inference
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: ComboBox
+      name: method
+    - type: ComboBox
+      name: se
+    - type: TextBox
+      name: ciWidth
+      label: Confidence level (%)
+      format: number
+- type: CheckBox
+  name: plot
+...

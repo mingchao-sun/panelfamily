@@ -1,0 +1,79 @@
+---
+title: Panel Data Family
+name: panelfamily
+version: 1.0.0
+jms: '1.0'
+authors:
+  - Mingchao Sun
+maintainer: Mingchao Sun <mingchao.sun@hotmail.com>
+date: '2026-12-15'
+type: R
+description: >-
+  Panel data econometrics: panel structure and variation, pooled OLS, fixed
+  effects (unit and two-way) with robust and cluster-robust errors. Random
+  effects (Swamy-Arora GLS), specification tests (Breusch-Pagan, Wooldridge,
+  Hausman, Mundlak), and a comparison of the three estimators.
+datasets:
+  - name: Simulated panel (balanced)
+    path: sim_panel.csv
+    description: >-
+      60 firms observed for 12 years (2011-2022). Unit firm, time year. y
+      depends on x1 and x2 and on a firm effect that is correlated with x1.
+  - name: Simulated panel (unbalanced)
+    path: sim_panel_unbalanced.csv
+    description: >-
+      The balanced panel with about 15% of the rows removed at random; firm 7 is
+      observed in 2011-2013 only.
+analyses:
+  - name: pdesc
+    title: Panel Structure and Variation
+    menuGroup: Panel
+    menuSubgroup: Preliminary
+    menuTitle: Panel Structure
+    menuSubtitle: Balance, gaps and within and between variation
+    ns: panelfamily
+    category: analyses
+  - name: pooled
+    title: Pooled OLS
+    menuGroup: Panel
+    menuSubgroup: Estimation
+    menuTitle: Pooled OLS
+    menuSubtitle: Pooled regression with robust or cluster-robust errors
+    ns: panelfamily
+    category: analyses
+  - name: fe
+    title: Fixed Effects
+    menuGroup: Panel
+    menuSubgroup: Estimation
+    menuTitle: Fixed Effects
+    menuSubtitle: Within estimator with unit or two-way effects and F test
+    ns: panelfamily
+    category: analyses
+  - name: re
+    title: Random Effects
+    menuGroup: Panel
+    menuSubgroup: Estimation
+    menuTitle: Random Effects
+    menuSubtitle: Swamy-Arora GLS with robust or cluster-robust errors
+    ns: panelfamily
+    category: analyses
+  - name: ptests
+    title: Specification Tests
+    menuGroup: Panel
+    menuSubgroup: Estimation
+    menuTitle: Specification Tests
+    menuSubtitle: Breusch-Pagan LM, Wooldridge serial correlation, Hausman and Mundlak
+    ns: panelfamily
+    category: analyses
+  - name: pcompare
+    title: Compare Panel Estimators
+    menuGroup: Panel
+    menuSubgroup: Estimation
+    menuTitle: Compare Estimators
+    menuSubtitle: Pooled OLS, fixed and random effects side by side with a forest plot
+    ns: panelfamily
+    category: analyses
+usesNative: true
+minApp: 1.0.8
+
+...

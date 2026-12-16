@@ -1,0 +1,17 @@
+Package: panelfamily
+Type: Package
+Title: Panel Data Family for jamovi
+Version: 1.0.0
+Author: Mingchao Sun
+Maintainer: Mingchao Sun <mingchao.sun@hotmail.com>
+URL: https://github.com/mingchao-sun/panelfamily
+BugReports: https://github.com/mingchao-sun/panelfamily/issues
+Description: Panel data econometrics in jamovi: panel structure and variation, pooled OLS, and fixed
+    effects (unit and two-way) with robust and cluster-robust errors.
+License: GPL-3
+Encoding: UTF-8
+Imports:
+    jmvcore (>= 2.3.4),
+    R6
+Suggests:
+    testthat

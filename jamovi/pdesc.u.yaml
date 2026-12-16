@@ -1,0 +1,35 @@
+name: pdesc
+title: Panel Structure and Variation
+jus: '3.0'
+stage: 0
+compilerMode: tame
+children:
+- type: VariableSupplier
+  persistentItems: false
+  permitted:
+  - numeric
+  - factor
+  - id
+  stretchFactor: 1
+  children:
+  - type: TargetLayoutBox
+    label: Unit (entity)
+    children:
+    - type: VariablesListBox
+      name: unit
+      isTarget: true
+      maxItemCount: 1
+  - type: TargetLayoutBox
+    label: Time
+    children:
+    - type: VariablesListBox
+      name: time
+      isTarget: true
+      maxItemCount: 1
+  - type: TargetLayoutBox
+    label: Variables
+    children:
+    - type: VariablesListBox
+      name: vars
+      isTarget: true
+...

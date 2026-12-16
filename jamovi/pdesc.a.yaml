@@ -1,0 +1,31 @@
+name: pdesc
+title: Panel Structure and Variation
+jas: '1.2'
+version: 1.0.0
+menuGroup: Panel
+menuSubgroup: Preliminary
+menuTitle: Panel Structure
+menuSubtitle: Balance, gaps and within and between variation
+options:
+- name: data
+  type: Data
+- name: unit
+  title: Unit (entity)
+  type: Variable
+  permitted:
+  - numeric
+  - factor
+  - id
+- name: time
+  title: Time
+  type: Variable
+  permitted:
+  - numeric
+  - factor
+  - id
+- name: vars
+  title: Variables
+  type: Variables
+  permitted:
+  - numeric
+...

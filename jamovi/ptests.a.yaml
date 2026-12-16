@@ -1,0 +1,76 @@
+name: ptests
+title: Specification Tests
+jas: '1.2'
+version: 1.0.0
+menuGroup: Panel
+menuSubgroup: Estimation
+menuTitle: Specification Tests
+menuSubtitle: Breusch-Pagan LM, Wooldridge serial correlation, Hausman and Mundlak
+options:
+- name: data
+  type: Data
+- name: unit
+  title: Unit (entity)
+  type: Variable
+  permitted:
+  - numeric
+  - factor
+  - id
+- name: time
+  title: Time
+  type: Variable
+  permitted:
+  - numeric
+  - factor
+  - id
+- name: dep
+  title: Dependent variable
+  type: Variable
+  permitted:
+  - numeric
+- name: covs
+  title: Regressors
+  type: Variables
+  permitted:
+  - numeric
+- name: bp
+  title: Breusch-Pagan LM test (pooled OLS)
+  type: Bool
+  default: true
+- name: bpEffect
+  title: Effects tested
+  type: List
+  options:
+  - name: individual
+    title: Unit effects
+  - name: time
+    title: Time effects
+  - name: twoways
+    title: Unit and time effects (two-way)
+  default: individual
+- name: method
+  title: Variance components
+  type: List
+  options:
+  - name: swar
+    title: Swamy-Arora
+  - name: walhus
+    title: Wallace-Hussain
+  default: swar
+- name: wooldridge
+  title: Wooldridge test for serial correlation (fixed effects)
+  type: Bool
+  default: true
+- name: hausman
+  title: Hausman test (classical, fixed vs random effects)
+  type: Bool
+  default: true
+- name: hetero
+  title: Groupwise heteroskedasticity (modified Wald, fixed effects)
+  type: Bool
+  default: true
+- name: mundlak
+  title: Mundlak robust Hausman test (clustered by unit)
+  type: Bool
+  default: true
+...

@@ -1,0 +1,62 @@
+refs:
+    panelfamily:
+        type: 'software'
+        author: Sun, M.
+        year: 2026
+        title: 'panelfamily: Panel Data Family for jamovi'
+        publisher: '[jamovi module]'
+        url: https://github.com/mingchao-sun/panelfamily
+
+    wooldridge2010:
+        type: 'book'
+        author: Wooldridge, J. M.
+        year: 2010
+        title: 'Econometric analysis of cross section and panel data (2nd ed.)'
+        publisher: 'MIT Press'
+
+    mundlak1978:
+        type: 'article'
+        author: Mundlak, Y.
+        year: 1978
+        title: 'On the pooling of time series and cross section data'
+        publisher: 'Econometrica, 46(1), 69-85'
+        url: https://doi.org/10.2307/1913646
+
+    cameron2015:
+        type: 'article'
+        author: Cameron, A. C., & Miller, D. L.
+        year: 2015
+        title: 'A practitioner''s guide to cluster-robust inference'
+        publisher: 'Journal of Human Resources, 50(2), 317-372'
+        url: https://doi.org/10.3368/jhr.50.2.317
+
+    cameron2011:
+        type: 'article'
+        author: Cameron, A. C., Gelbach, J. B., & Miller, D. L.
+        year: 2011
+        title: 'Robust inference with multiway clustering'
+        publisher: 'Journal of Business & Economic Statistics, 29(2), 238-249'
+        url: https://doi.org/10.1198/jbes.2010.07136
+
+    croissant2008:
+        type: 'article'
+        author: Croissant, Y., & Millo, G.
+        year: 2008
+        title: 'Panel data econometrics in R: the plm package'
+        publisher: 'Journal of Statistical Software, 27(2), 1-43'
+        url: https://doi.org/10.18637/jss.v027.i02
+
+    swamy1972:
+        type: 'article'
+        author: Swamy, P. A. V. B., & Arora, S. S.
+        year: 1972
+        title: 'The exact finite sample properties of the estimators of coefficients in the error components regression models'
+        publisher: 'Econometrica, 40(2), 261-275'
+        url: https://doi.org/10.2307/1909405
+
+    breusch1980:
+        type: 'article'
+        author: Breusch, T. S., & Pagan, A. R.
+        year: 1980
+        title: 'The Lagrange multiplier test and its applications to model specification in econometrics'
+        publisher: 'Review of Economic Studies, 47(1), 239-253'

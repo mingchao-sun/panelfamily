@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="44" viewBox="0 0 74 44">
+  <title>Panel Data Family</title>
+  <path d="M4 10 H70 M4 22 H70 M4 34 H70" fill="none" stroke="#9a9a9a" stroke-width="1" stroke-linecap="round"/>
+  <path d="M6 10 L16 8 L26 11 L36 7 L46 10 L56 8 L68 9" fill="none" stroke="#6b9de8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M6 22 L16 20 L26 24 L36 19 L46 23 L56 20 L68 21" fill="none" stroke="#e8a04a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M6 34 L16 31 L26 35 L36 30 L46 33 L56 31 L68 32" fill="none" stroke="#5fae7a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

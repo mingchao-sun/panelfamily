@@ -1,0 +1,569 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-08 00:00:00+0900\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+"Language: zh_Hans\n"
+
+msgid "60 firms observed for 12 years (2011-2022). Unit firm, time year. y depends on x1 and x2 and on a firm effect that is correlated with x1."
+msgstr "60 家企业、12 年（2011–2022）的观测。单位为 firm，时间为 year。y 依赖于 x1、x2 以及与 x1 相关的企业效应。"
+
+msgid "Adjusted R²"
+msgstr "调整 R²"
+
+msgid "Average periods per unit"
+msgstr "每个单位的平均期数"
+
+msgid "Balance, gaps and within and between variation"
+msgstr "平衡性、缺口以及组内与组间变异"
+
+msgid "Between R²"
+msgstr "组间 R²"
+
+msgid "Between SD"
+msgstr "组间标准差"
+
+msgid "Breusch-Pagan LM test (pooled OLS)"
+msgstr "Breusch-Pagan LM 检验（混合 OLS）"
+
+msgid "Breusch-Pagan LM, Wooldridge serial correlation, Hausman and Mundlak"
+msgstr "Breusch-Pagan LM、Wooldridge 序列相关、Hausman 与 Mundlak"
+
+msgid "Classical"
+msgstr "经典"
+
+msgid "Clustered by time"
+msgstr "按时间聚类"
+
+msgid "Clustered by unit"
+msgstr "按单位聚类"
+
+msgid "Coefficients"
+msgstr "系数"
+
+msgid "Coefficients by Estimator"
+msgstr "各估计量的系数"
+
+msgid "Compare Estimators"
+msgstr "比较估计量"
+
+msgid "Compare Panel Estimators"
+msgstr "比较面板估计量"
+
+msgid "Component"
+msgstr "成分"
+
+msgid "Confidence level (%)"
+msgstr "置信水平（%）"
+
+msgid "Dependent variable"
+msgstr "因变量"
+
+msgid "Dependent Variable"
+msgstr "因变量"
+
+msgid "df"
+msgstr "df"
+
+msgid "df1"
+msgstr "df1"
+
+msgid "df2"
+msgstr "df2"
+
+msgid "Effects"
+msgstr "效应"
+
+msgid "Effects tested"
+msgstr "检验的效应"
+
+msgid "Estimate"
+msgstr "估计值"
+
+msgid "Estimation"
+msgstr "估计"
+
+msgid "F Test for the Effects"
+msgstr "效应的 F 检验"
+
+msgid "Fixed Effects"
+msgstr "固定效应"
+
+msgid "Forest plot"
+msgstr "森林图"
+
+msgid "Forest Plot of the Coefficients"
+msgstr "系数森林图"
+
+msgid "Gaps and Single-Period Units"
+msgstr "缺口与单期单位"
+
+msgid "Groupwise heteroskedasticity (modified Wald, fixed effects)"
+msgstr "分组异方差（修正 Wald，固定效应）"
+
+msgid "Hausman test (classical, fixed vs random effects)"
+msgstr "Hausman 检验（经典，固定与随机效应）"
+
+msgid "Inference"
+msgstr "推断"
+
+msgid "Item"
+msgstr "项目"
+
+msgid "Lower"
+msgstr "下限"
+
+msgid "Max"
+msgstr "最大值"
+
+msgid "Mean"
+msgstr "均值"
+
+msgid "Min"
+msgstr "最小值"
+
+msgid "Model"
+msgstr "模型"
+
+msgid "Models"
+msgstr "模型"
+
+msgid "Mundlak robust Hausman test (clustered by unit)"
+msgstr "Mundlak 稳健 Hausman 检验（按单位聚类）"
+
+msgid "Mundlak Terms (Unit Means of the Regressors)"
+msgstr "Mundlak 项（解释变量的单位均值）"
+
+msgid "Observations"
+msgstr "观测数"
+
+msgid "Overall R²"
+msgstr "整体 R²"
+
+msgid "Panel"
+msgstr "面板"
+
+msgid "Panel data econometrics: panel structure and variation, pooled OLS, fixed effects (unit and two-way) with robust and cluster-robust errors. Random effects (Swamy-Arora GLS), specification tests (Breusch-Pagan, Wooldridge, Hausman, Mundlak), and a comparison of the three estimators."
+msgstr "面板数据计量经济学：面板结构与变异、混合 OLS、单位及双向固定效应（稳健与聚类稳健标准误）、随机效应（Swamy-Arora GLS）、设定检验（Breusch-Pagan、Wooldridge、Hausman、Mundlak）以及三种估计量的比较。"
+
+msgid "Panel Data Family"
+msgstr "面板数据系列"
+
+msgid "Panel Structure"
+msgstr "面板结构"
+
+msgid "Panel Structure and Variation"
+msgstr "面板结构与变异"
+
+msgid "Parameters"
+msgstr "参数"
+
+msgid "Pooled OLS"
+msgstr "混合 OLS"
+
+msgid "Pooled OLS, fixed and random effects side by side with a forest plot"
+msgstr "混合 OLS、固定效应与随机效应并列比较，并附森林图"
+
+msgid "Pooled regression with robust or cluster-robust errors"
+msgstr "采用稳健或聚类稳健标准误的混合回归"
+
+msgid "Preliminary"
+msgstr "预备分析"
+
+msgid "R²"
+msgstr "R²"
+
+msgid "Random Effects"
+msgstr "随机效应"
+
+msgid "Regressors"
+msgstr "解释变量"
+
+msgid "Residual df"
+msgstr "残差自由度"
+
+msgid "Residual SD"
+msgstr "残差标准差"
+
+msgid "Robust (HC0)"
+msgstr "稳健（HC0）"
+
+msgid "Robust (HC1)"
+msgstr "稳健（HC1）"
+
+msgid "Robust (HC2)"
+msgstr "稳健（HC2）"
+
+msgid "Robust (HC3)"
+msgstr "稳健（HC3）"
+
+msgid "SD"
+msgstr "标准差"
+
+msgid "SE"
+msgstr "标准误"
+
+msgid "Simulated panel (balanced)"
+msgstr "模拟面板（平衡）"
+
+msgid "Simulated panel (unbalanced)"
+msgstr "模拟面板（非平衡）"
+
+msgid "Specification Tests"
+msgstr "设定检验"
+
+msgid "Standard errors"
+msgstr "标准误"
+
+msgid "Statistic"
+msgstr "统计量"
+
+msgid "Swamy-Arora"
+msgstr "Swamy-Arora"
+
+msgid "Swamy-Arora GLS with robust or cluster-robust errors"
+msgstr "采用稳健或聚类稳健标准误的 Swamy-Arora GLS"
+
+msgid "Term"
+msgstr "项"
+
+msgid "Test"
+msgstr "检验"
+
+msgid "Tests"
+msgstr "检验"
+
+msgid "The balanced panel with about 15% of the rows removed at random; firm 7 is observed in 2011-2013 only."
+msgstr "平衡面板随机删去约 15% 的行；firm 7 仅在 2011–2013 年被观测。"
+
+msgid "Time"
+msgstr "时间"
+
+msgid "Time effects"
+msgstr "时间效应"
+
+msgid "Time fixed effects"
+msgstr "时间固定效应"
+
+msgid "Two-way clustered (unit and time)"
+msgstr "双向聚类（单位与时间）"
+
+msgid "Unit (entity)"
+msgstr "单位（个体）"
+
+msgid "Unit and time effects (two-way)"
+msgstr "单位与时间效应（双向）"
+
+msgid "Unit effects"
+msgstr "单位效应"
+
+msgid "Units"
+msgstr "单位数"
+
+msgid "Upper"
+msgstr "上限"
+
+msgid "Value"
+msgstr "值"
+
+msgid "Variable"
+msgstr "变量"
+
+msgid "Variables"
+msgstr "变量"
+
+msgid "Variance components"
+msgstr "方差分量"
+
+msgid "Variance Components"
+msgstr "方差分量"
+
+msgid "Variation of the Variables"
+msgstr "变量的变异"
+
+msgid "Wald χ²"
+msgstr "Wald χ²"
+
+msgid "Wallace-Hussain"
+msgstr "Wallace-Hussain"
+
+msgid "Weights (optional)"
+msgstr "权重（可选）"
+
+msgid "Within estimator with unit or two-way effects and F test"
+msgstr "单位或双向效应的组内估计量及 F 检验"
+
+msgid "Within R²"
+msgstr "组内 R²"
+
+msgid "Within SD"
+msgstr "组内标准差"
+
+msgid "Wooldridge test for serial correlation (fixed effects)"
+msgstr "Wooldridge 序列相关检验（固定效应）"
+
+msgid "%s%% Confidence Interval"
+msgstr "%s%% 置信区间"
+
+msgid "Intercept"
+msgstr "截距"
+
+msgid "Standard errors are clustered by unit (%d clusters); t tests use %d degrees of freedom."
+msgstr "标准误按单位聚类（%d 个聚类）；t 检验使用 %d 个自由度。"
+
+msgid "Standard errors are clustered by period (%d clusters); t tests use %d degrees of freedom."
+msgstr "标准误按时间聚类（%d 个聚类）；t 检验使用 %d 个自由度。"
+
+msgid "Standard errors are two-way clustered by unit and period; t tests use %d degrees of freedom (the smaller number of clusters, less one)."
+msgstr "标准误按单位与时间双向聚类；t 检验使用 %d 个自由度（聚类数较小者减一）。"
+
+msgid "Select the unit variable."
+msgstr "请选择单位变量。"
+
+msgid "Select the time variable."
+msgstr "请选择时间变量。"
+
+msgid "The weights must be positive."
+msgstr "权重必须为正数。"
+
+msgid "No complete observations: check the unit, time and analysis variables."
+msgstr "没有完整的观测：请检查单位、时间和分析变量。"
+
+msgid "Unit '%s' has more than one row in period '%s'. Each unit may appear only once in each period."
+msgstr "单位 '%s' 在期间 '%s' 中有多行。每个单位在每个期间只能出现一次。"
+
+msgid "The two-way within transformation did not converge. Check that every unit and every period has observations."
+msgstr "双向组内变换未收敛。请检查每个单位和每个期间是否都有观测。"
+
+msgid "Weights are not supported with two-way fixed effects in this version."
+msgstr "本版本的双向固定效应不支持权重。"
+
+msgid "'%s' does not vary within the groups defined by the fixed effects, so it cannot be estimated with them."
+msgstr "'%s' 在固定效应定义的组内没有变化，因此无法与这些效应一起估计。"
+
+msgid "The regressors are collinear: remove one of them."
+msgstr "解释变量存在共线性：请去掉其中一个。"
+
+msgid "Too few observations for this model."
+msgstr "该模型的观测数太少。"
+
+msgid "Too few observations for random effects."
+msgstr "随机效应模型的观测数太少。"
+
+msgid "Too few consecutive periods to test for serial correlation."
+msgstr "连续期数太少，无法检验序列相关。"
+
+msgid "A regressor does not vary within units, so the Mundlak test cannot be computed."
+msgstr "有解释变量在单位内没有变化，因此无法计算 Mundlak 检验。"
+
+msgid "The estimated idiosyncratic variance is not positive; the random effects model cannot be estimated."
+msgstr "估计的特质方差不为正，无法估计随机效应模型。"
+
+msgid "The dependent variable cannot also be a regressor."
+msgstr "因变量不能同时作为解释变量。"
+
+msgid "Select at least one regressor."
+msgstr "请至少选择一个解释变量。"
+
+msgid "Unit effects (given the time effects)"
+msgstr "单位效应（给定时间效应）"
+
+msgid "%d row(s) with a missing value were left out."
+msgstr "已剔除 %d 行含缺失值的观测。"
+
+msgid "%d unit(s) observed in one period were dropped (%d row(s)); they carry no information for the unit effects."
+msgstr "已剔除只在一个期间观测到的 %d 个单位（%d 行）；它们不提供单位效应的信息。"
+
+msgid "The intercept is absorbed by the fixed effects and is not reported."
+msgstr "截距已被固定效应吸收，因此不予报告。"
+
+msgid "Weighted within estimator: the weights are applied within each unit."
+msgstr "加权组内估计量：权重在每个单位内部应用。"
+
+msgid "Fixed effects (unit)"
+msgstr "固定效应（单位）"
+
+msgid "Random effects"
+msgstr "随机效应"
+
+msgid "Fixed effects"
+msgstr "固定效应"
+
+msgid "The comparison needs at least two units."
+msgstr "比较至少需要两个单位。"
+
+msgid "R²: overall for pooled OLS and random effects, within for fixed effects."
+msgstr "R²：混合 OLS 与随机效应为整体值，固定效应为组内值。"
+
+msgid "The fixed effects model does not report an intercept (it is absorbed by the unit effects)."
+msgstr "固定效应模型不报告截距（它被单位效应吸收）。"
+
+msgid "Hausman test (classical covariances): χ² = %.2f, df = %d, p = %s."
+msgstr "Hausman 检验（经典协方差）：χ² = %.2f，df = %d，p = %s。"
+
+msgid "Hausman test (classical covariances): |χ²| = %.2f, df = %d, p = %s. The difference of the covariance matrices is not positive definite, so read this result with care."
+msgstr "Hausman 检验（经典协方差）：|χ²| = %.2f，df = %d，p = %s。协方差矩阵之差不是正定的，请谨慎解释该结果。"
+
+msgid "Coefficient"
+msgstr "系数"
+
+msgid "Coefficients with %s%% confidence intervals"
+msgstr "系数及其 %s%% 置信区间"
+
+msgid "Units (N)"
+msgstr "单位数（N）"
+
+msgid "Distinct periods"
+msgstr "不同期间数"
+
+msgid "First period"
+msgstr "第一期"
+
+msgid "Last period"
+msgstr "最后一期"
+
+msgid "Observations used"
+msgstr "使用的观测数"
+
+msgid "Fewest periods per unit"
+msgstr "每个单位的最少期数"
+
+msgid "Most periods per unit"
+msgstr "每个单位的最多期数"
+
+msgid "Balanced panel"
+msgstr "平衡面板"
+
+msgid "Unit-period cells missing"
+msgstr "缺失的单位-期间单元数"
+
+msgid "Units with gaps"
+msgstr "有缺口的单位数"
+
+msgid "Units observed in one period"
+msgstr "只观测一期的单位数"
+
+msgid "Rows dropped (missing values)"
+msgstr "剔除的行数（缺失值）"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "No"
+msgstr "否"
+
+msgid "No unit has missing periods between its first and last period."
+msgstr "没有单位在其首末期之间存在缺失期。"
+
+msgid "missing period(s)"
+msgstr "缺失期"
+
+msgid "%d unit(s) have missing periods. The first %d are listed:"
+msgstr "有 %d 个单位存在缺失期，列出前 %d 个："
+
+msgid "%d row(s) with a missing value in the unit, time or analysis variables were left out."
+msgstr "已剔除单位、时间或分析变量中含缺失值的 %d 行。"
+
+msgid "The panel is unbalanced. Fixed effects and random effects estimators use the available observations."
+msgstr "面板为非平衡的。固定效应与随机效应估计量使用可用的观测。"
+
+msgid "%d unit(s) are observed in one period only. They contribute nothing to the unit effects."
+msgstr "有 %d 个单位只观测一期，它们对单位效应没有贡献。"
+
+msgid "Weighted least squares: the weights multiply each squared residual."
+msgstr "加权最小二乘：权重乘以每个残差平方。"
+
+msgid "Time fixed effects are included (%d dummies); their coefficients are not shown."
+msgstr "已包含时间固定效应（%d 个虚拟变量）；不显示其系数。"
+
+msgid "Breusch-Pagan LM test: period effects (χ²)"
+msgstr "Breusch-Pagan LM 检验：时间效应（χ²）"
+
+msgid "Breusch-Pagan LM test: unit and period effects (χ²)"
+msgstr "Breusch-Pagan LM 检验：单位与时间效应（χ²）"
+
+msgid "Breusch-Pagan LM test: unit effects (χ²)"
+msgstr "Breusch-Pagan LM 检验：单位效应（χ²）"
+
+msgid "Honda test: period effects (z, one-sided)"
+msgstr "Honda 检验：时间效应（z，单侧）"
+
+msgid "Honda test: unit and period effects (z, one-sided)"
+msgstr "Honda 检验：单位与时间效应（z，单侧）"
+
+msgid "Honda test: unit effects (z, one-sided)"
+msgstr "Honda 检验：单位效应（z，单侧）"
+
+msgid "Groupwise heteroskedasticity, modified Wald (χ²)"
+msgstr "分组异方差，修正 Wald（χ²）"
+
+msgid "Hausman test, classical covariances (χ²)"
+msgstr "Hausman 检验，经典协方差（χ²）"
+
+msgid "Mundlak robust Hausman test, clustered by unit (χ²)"
+msgstr "Mundlak 稳健 Hausman 检验，按单位聚类（χ²）"
+
+msgid "The tests need at least two units."
+msgstr "检验至少需要两个单位。"
+
+msgid "The LM tests use the pooled OLS residuals of %d observations in %d groups."
+msgstr "LM 检验使用 %d 个观测（%d 组）的混合 OLS 残差。"
+
+msgid "Modified Wald test (Greene, 2000, as in Stata xttest3): H0 is one error variance for all units. With few periods per unit it tends to reject too often, so read a rejection with care."
+msgstr "修正 Wald 检验（Greene, 2000，与 Stata xttest3 相同的公式）：H0 为所有单位的误差方差相同。每个单位的期数较少时，容易过度拒绝，请谨慎解释拒绝结果。"
+
+msgid "Serial correlation: estimated first-order coefficient %.3f against %.3f under the null (%d consecutive pairs)."
+msgstr "序列相关：估计的一阶系数为 %.3f，原假设下为 %.3f（%d 组连续观测）。"
+
+msgid "The difference of the covariance matrices of the fixed and random effects estimators is not positive definite, so the statistic uses its absolute value (as in plm). Read it with care and rely on the Mundlak test."
+msgstr "固定效应与随机效应估计量协方差矩阵之差不是正定的，因此统计量取绝对值（与 plm 相同）。请谨慎解释，并以 Mundlak 检验为准。"
+
+msgid "H0: the random effects estimator is consistent. The test is robust to heteroskedasticity and serial correlation; it rejects when the unit means of the regressors have non-zero coefficients."
+msgstr "H0：随机效应估计量是一致的。该检验对异方差和序列相关稳健；当解释变量的单位均值系数不为零时拒绝原假设。"
+
+msgid "Idiosyncratic SD (σν)"
+msgstr "特质误差标准差（σν）"
+
+msgid "Unit effect SD (σμ)"
+msgstr "单位效应标准差（σμ）"
+
+msgid "Share of variance from unit effects (ρ)"
+msgstr "单位效应所占方差的比例（ρ）"
+
+msgid "Smallest θ across units"
+msgstr "各单位中的最小 θ"
+
+msgid "Largest θ across units"
+msgstr "各单位中的最大 θ"
+
+msgid "Random effects needs at least two units."
+msgstr "随机效应至少需要两个单位。"
+
+msgid "Variance components by Wallace-Hussain (quadratic forms of the pooled OLS residuals)."
+msgstr "方差分量采用 Wallace-Hussain 方法估计（混合 OLS 残差的二次型）。"
+
+msgid "Variance components by Swamy-Arora (within and between residuals)."
+msgstr "方差分量采用 Swamy-Arora 方法估计（组内与组间残差）。"
+
+msgid "Units observed in one period are kept: they inform the between variation, which the random effects estimator uses."
+msgstr "保留只观测一期的单位：它们为组间变异提供信息，随机效应估计量会使用这些信息。"
+
+msgid "The estimated unit-effect variance was negative and is set to zero, so the random effects estimator equals pooled OLS. Compare the Hausman and Mundlak tests with care."
+msgstr "估计的单位效应方差为负，已取为零，因此随机效应估计量等于混合 OLS。请谨慎比较 Hausman 与 Mundlak 检验。"
+
+msgid "The Wald test is the joint test that all slopes are zero; the statistic uses the chosen standard errors."
+msgstr "Wald 检验是所有斜率同时为零的联合检验；统计量使用所选的标准误。"
+
+msgid "Wooldridge test, within residuals (F)"
+msgstr "Wooldridge 检验，within 残差（F）"
+
+msgid "Wooldridge test, first-difference residuals as in xtserial (F)"
+msgstr "Wooldridge 检验，与 xtserial 相同的一阶差分残差（F）"
+
+msgid "First-difference form (as Stata xtserial, Drukker 2003): estimated coefficient %.3f against -0.5 under the null (%d consecutive pairs). The within form above uses the within residuals and the null -1/(T-1); the two statistics are different tests of the same hypothesis and need not agree."
+msgstr "一阶差分形式（与 Stata xtserial、Drukker 2003 相同）：估计系数为 %.3f，原假设下为 -0.5（%d 组连续观测）。上方的 within 形式使用 within 残差与原假设值 -1/(T-1)。两者是同一假设的不同检验，结果不必一致。"
+
+msgid "%d unit(s) observed in one period were dropped (%d row(s)) so that the heteroskedasticity, Wooldridge and Mundlak tests use the same sample. The Breusch-Pagan and Hausman tests use all observations."
+msgstr "为使异方差、Wooldridge 与 Mundlak 检验使用同一样本，已剔除只在一个期间观测到的 %d 个单位（%d 行）。Breusch-Pagan 与 Hausman 检验使用全部观测。"

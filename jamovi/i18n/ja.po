@@ -1,0 +1,569 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-08 00:00:00+0900\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+"Language: ja\n"
+
+msgid "60 firms observed for 12 years (2011-2022). Unit firm, time year. y depends on x1 and x2 and on a firm effect that is correlated with x1."
+msgstr "企業60社を12年間（2011〜2022年）観測したデータ。単位は firm、時点は year。y は x1 と x2、および x1 と相関する企業効果に依存する。"
+
+msgid "Adjusted R²"
+msgstr "自由度調整済み R²"
+
+msgid "Average periods per unit"
+msgstr "単位あたりの平均期間数"
+
+msgid "Balance, gaps and within and between variation"
+msgstr "バランス、欠測期間、組内・組間の変動"
+
+msgid "Between R²"
+msgstr "組間 R²"
+
+msgid "Between SD"
+msgstr "組間標準偏差"
+
+msgid "Breusch-Pagan LM test (pooled OLS)"
+msgstr "Breusch-Pagan LM 検定（プール OLS）"
+
+msgid "Breusch-Pagan LM, Wooldridge serial correlation, Hausman and Mundlak"
+msgstr "Breusch-Pagan LM、Wooldridge 系列相関、Hausman、Mundlak"
+
+msgid "Classical"
+msgstr "古典的"
+
+msgid "Clustered by time"
+msgstr "時点によるクラスター"
+
+msgid "Clustered by unit"
+msgstr "単位によるクラスター"
+
+msgid "Coefficients"
+msgstr "係数"
+
+msgid "Coefficients by Estimator"
+msgstr "推定量別の係数"
+
+msgid "Compare Estimators"
+msgstr "推定量の比較"
+
+msgid "Compare Panel Estimators"
+msgstr "パネル推定量の比較"
+
+msgid "Component"
+msgstr "成分"
+
+msgid "Confidence level (%)"
+msgstr "信頼水準（%）"
+
+msgid "Dependent variable"
+msgstr "従属変数"
+
+msgid "Dependent Variable"
+msgstr "従属変数"
+
+msgid "df"
+msgstr "df"
+
+msgid "df1"
+msgstr "df1"
+
+msgid "df2"
+msgstr "df2"
+
+msgid "Effects"
+msgstr "効果"
+
+msgid "Effects tested"
+msgstr "検定する効果"
+
+msgid "Estimate"
+msgstr "推定値"
+
+msgid "Estimation"
+msgstr "推定"
+
+msgid "F Test for the Effects"
+msgstr "効果の F 検定"
+
+msgid "Fixed Effects"
+msgstr "固定効果"
+
+msgid "Forest plot"
+msgstr "フォレストプロット"
+
+msgid "Forest Plot of the Coefficients"
+msgstr "係数のフォレストプロット"
+
+msgid "Gaps and Single-Period Units"
+msgstr "欠測期間と単一期間の単位"
+
+msgid "Groupwise heteroskedasticity (modified Wald, fixed effects)"
+msgstr "グループ別の不均一分散（修正 Wald、固定効果）"
+
+msgid "Hausman test (classical, fixed vs random effects)"
+msgstr "Hausman 検定（古典的、固定効果対変量効果）"
+
+msgid "Inference"
+msgstr "推測"
+
+msgid "Item"
+msgstr "項目"
+
+msgid "Lower"
+msgstr "下限"
+
+msgid "Max"
+msgstr "最大"
+
+msgid "Mean"
+msgstr "平均"
+
+msgid "Min"
+msgstr "最小"
+
+msgid "Model"
+msgstr "モデル"
+
+msgid "Models"
+msgstr "モデル"
+
+msgid "Mundlak robust Hausman test (clustered by unit)"
+msgstr "Mundlak 頑健 Hausman 検定（単位によるクラスター）"
+
+msgid "Mundlak Terms (Unit Means of the Regressors)"
+msgstr "Mundlak 項（説明変数の単位平均）"
+
+msgid "Observations"
+msgstr "観測数"
+
+msgid "Overall R²"
+msgstr "全体 R²"
+
+msgid "Panel"
+msgstr "パネル"
+
+msgid "Panel data econometrics: panel structure and variation, pooled OLS, fixed effects (unit and two-way) with robust and cluster-robust errors. Random effects (Swamy-Arora GLS), specification tests (Breusch-Pagan, Wooldridge, Hausman, Mundlak), and a comparison of the three estimators."
+msgstr "パネルデータの計量経済学：パネル構造と変動、プール OLS、単位および二元の固定効果（頑健および聚類頑健な標準誤差）、変量効果（Swamy-Arora の GLS）、仕様検定（Breusch-Pagan、Wooldridge、Hausman、Mundlak）、3 つの推定量の比較。"
+
+msgid "Panel Data Family"
+msgstr "パネルデータファミリー"
+
+msgid "Panel Structure"
+msgstr "パネル構造"
+
+msgid "Panel Structure and Variation"
+msgstr "パネル構造と変動"
+
+msgid "Parameters"
+msgstr "パラメータ"
+
+msgid "Pooled OLS"
+msgstr "プール OLS"
+
+msgid "Pooled OLS, fixed and random effects side by side with a forest plot"
+msgstr "プール OLS、固定効果、変量効果を並べ、フォレストプロットを付ける"
+
+msgid "Pooled regression with robust or cluster-robust errors"
+msgstr "頑健または聚類頑健な標準誤差によるプール回帰"
+
+msgid "Preliminary"
+msgstr "予備分析"
+
+msgid "R²"
+msgstr "R²"
+
+msgid "Random Effects"
+msgstr "変量効果"
+
+msgid "Regressors"
+msgstr "説明変数"
+
+msgid "Residual df"
+msgstr "残差の自由度"
+
+msgid "Residual SD"
+msgstr "残差の標準偏差"
+
+msgid "Robust (HC0)"
+msgstr "頑健（HC0）"
+
+msgid "Robust (HC1)"
+msgstr "頑健（HC1）"
+
+msgid "Robust (HC2)"
+msgstr "頑健（HC2）"
+
+msgid "Robust (HC3)"
+msgstr "頑健（HC3）"
+
+msgid "SD"
+msgstr "標準偏差"
+
+msgid "SE"
+msgstr "標準誤差"
+
+msgid "Simulated panel (balanced)"
+msgstr "シミュレーションパネル（バランス型）"
+
+msgid "Simulated panel (unbalanced)"
+msgstr "シミュレーションパネル（非バランス型）"
+
+msgid "Specification Tests"
+msgstr "仕様検定"
+
+msgid "Standard errors"
+msgstr "標準誤差"
+
+msgid "Statistic"
+msgstr "統計量"
+
+msgid "Swamy-Arora"
+msgstr "Swamy-Arora"
+
+msgid "Swamy-Arora GLS with robust or cluster-robust errors"
+msgstr "頑健または聚類頑健な標準誤差を伴う Swamy-Arora GLS"
+
+msgid "Term"
+msgstr "項"
+
+msgid "Test"
+msgstr "検定"
+
+msgid "Tests"
+msgstr "検定"
+
+msgid "The balanced panel with about 15% of the rows removed at random; firm 7 is observed in 2011-2013 only."
+msgstr "バランス型パネルから約15%の行をランダムに削除したもの。firm 7 は 2011〜2013 年のみ観測。"
+
+msgid "Time"
+msgstr "時点"
+
+msgid "Time effects"
+msgstr "時点効果"
+
+msgid "Time fixed effects"
+msgstr "時点固定効果"
+
+msgid "Two-way clustered (unit and time)"
+msgstr "二元クラスター（単位と時点）"
+
+msgid "Unit (entity)"
+msgstr "単位（個体）"
+
+msgid "Unit and time effects (two-way)"
+msgstr "単位効果と時点効果（二元）"
+
+msgid "Unit effects"
+msgstr "単位効果"
+
+msgid "Units"
+msgstr "単位数"
+
+msgid "Upper"
+msgstr "上限"
+
+msgid "Value"
+msgstr "値"
+
+msgid "Variable"
+msgstr "変数"
+
+msgid "Variables"
+msgstr "変数"
+
+msgid "Variance components"
+msgstr "分散成分"
+
+msgid "Variance Components"
+msgstr "分散成分"
+
+msgid "Variation of the Variables"
+msgstr "変数の変動"
+
+msgid "Wald χ²"
+msgstr "Wald χ²"
+
+msgid "Wallace-Hussain"
+msgstr "Wallace-Hussain"
+
+msgid "Weights (optional)"
+msgstr "重み（任意）"
+
+msgid "Within estimator with unit or two-way effects and F test"
+msgstr "単位または二元効果による組内推定量と F 検定"
+
+msgid "Within R²"
+msgstr "組内 R²"
+
+msgid "Within SD"
+msgstr "組内標準偏差"
+
+msgid "Wooldridge test for serial correlation (fixed effects)"
+msgstr "Wooldridge 系列相関検定（固定効果）"
+
+msgid "%s%% Confidence Interval"
+msgstr "%s%% 信頼区間"
+
+msgid "Intercept"
+msgstr "切片"
+
+msgid "Standard errors are clustered by unit (%d clusters); t tests use %d degrees of freedom."
+msgstr "標準誤差は単位でクラスター化（%d クラスター）。t 検定の自由度は %d。"
+
+msgid "Standard errors are clustered by period (%d clusters); t tests use %d degrees of freedom."
+msgstr "標準誤差は時点でクラスター化（%d クラスター）。t 検定の自由度は %d。"
+
+msgid "Standard errors are two-way clustered by unit and period; t tests use %d degrees of freedom (the smaller number of clusters, less one)."
+msgstr "標準誤差は単位と時点による二元クラスター。t 検定の自由度は %d（クラスター数の小さい方から 1 を引いた値）。"
+
+msgid "Select the unit variable."
+msgstr "単位変数を選択してください。"
+
+msgid "Select the time variable."
+msgstr "時点変数を選択してください。"
+
+msgid "The weights must be positive."
+msgstr "重みは正の値でなければなりません。"
+
+msgid "No complete observations: check the unit, time and analysis variables."
+msgstr "完全な観測がありません。単位、時点、分析変数を確認してください。"
+
+msgid "Unit '%s' has more than one row in period '%s'. Each unit may appear only once in each period."
+msgstr "単位 '%s' は期間 '%s' に複数の行があります。各単位は各期間に 1 回だけ現れる必要があります。"
+
+msgid "The two-way within transformation did not converge. Check that every unit and every period has observations."
+msgstr "二元の組内変換が収束しませんでした。すべての単位と期間に観測があるか確認してください。"
+
+msgid "Weights are not supported with two-way fixed effects in this version."
+msgstr "このバージョンでは二元固定効果で重みは使えません。"
+
+msgid "'%s' does not vary within the groups defined by the fixed effects, so it cannot be estimated with them."
+msgstr "'%s' は固定効果で定義される群の中で変動しないため、これらの効果と一緒には推定できません。"
+
+msgid "The regressors are collinear: remove one of them."
+msgstr "説明変数に多重共線性があります。いずれかを除いてください。"
+
+msgid "Too few observations for this model."
+msgstr "このモデルには観測数が少なすぎます。"
+
+msgid "Too few observations for random effects."
+msgstr "変量効果モデルには観測数が少なすぎます。"
+
+msgid "Too few consecutive periods to test for serial correlation."
+msgstr "系列相関を検定するための連続した期間が少なすぎます。"
+
+msgid "A regressor does not vary within units, so the Mundlak test cannot be computed."
+msgstr "説明変数の中に単位内で変動しないものがあるため、Mundlak 検定を計算できません。"
+
+msgid "The estimated idiosyncratic variance is not positive; the random effects model cannot be estimated."
+msgstr "推定された特異分散が正になりません。変量効果モデルは推定できません。"
+
+msgid "The dependent variable cannot also be a regressor."
+msgstr "従属変数を説明変数に同時に含めることはできません。"
+
+msgid "Select at least one regressor."
+msgstr "説明変数を少なくとも 1 つ選択してください。"
+
+msgid "Unit effects (given the time effects)"
+msgstr "単位効果（時点効果を所与として）"
+
+msgid "%d row(s) with a missing value were left out."
+msgstr "欠測値を含む %d 行を除外しました。"
+
+msgid "%d unit(s) observed in one period were dropped (%d row(s)); they carry no information for the unit effects."
+msgstr "1 期間だけ観測された単位 %d 件（%d 行）を除外しました。単位効果の推定には情報がないためです。"
+
+msgid "The intercept is absorbed by the fixed effects and is not reported."
+msgstr "切片は固定効果に吸収され、報告しません。"
+
+msgid "Weighted within estimator: the weights are applied within each unit."
+msgstr "重み付き組内推定量：重みは各単位の内側で適用されます。"
+
+msgid "Fixed effects (unit)"
+msgstr "固定効果（単位）"
+
+msgid "Random effects"
+msgstr "変量効果"
+
+msgid "Fixed effects"
+msgstr "固定効果"
+
+msgid "The comparison needs at least two units."
+msgstr "比較には少なくとも 2 つの単位が必要です。"
+
+msgid "R²: overall for pooled OLS and random effects, within for fixed effects."
+msgstr "R²：プール OLS と変量効果は全体、固定効果は組内の値です。"
+
+msgid "The fixed effects model does not report an intercept (it is absorbed by the unit effects)."
+msgstr "固定効果モデルは切片を報告しません（単位効果に吸収されるため）。"
+
+msgid "Hausman test (classical covariances): χ² = %.2f, df = %d, p = %s."
+msgstr "Hausman 検定（古典的共分散）：χ² = %.2f、df = %d、p = %s。"
+
+msgid "Hausman test (classical covariances): |χ²| = %.2f, df = %d, p = %s. The difference of the covariance matrices is not positive definite, so read this result with care."
+msgstr "Hausman 検定（古典的共分散）：|χ²| = %.2f、df = %d、p = %s。共分散行列の差が正定値ではないため、結果の解釈には注意してください。"
+
+msgid "Coefficient"
+msgstr "係数"
+
+msgid "Coefficients with %s%% confidence intervals"
+msgstr "係数と %s%% 信頼区間"
+
+msgid "Units (N)"
+msgstr "単位数（N）"
+
+msgid "Distinct periods"
+msgstr "期間の種類数"
+
+msgid "First period"
+msgstr "最初の期間"
+
+msgid "Last period"
+msgstr "最後の期間"
+
+msgid "Observations used"
+msgstr "使用した観測数"
+
+msgid "Fewest periods per unit"
+msgstr "単位あたりの最少期間数"
+
+msgid "Most periods per unit"
+msgstr "単位あたりの最多期間数"
+
+msgid "Balanced panel"
+msgstr "バランス型パネル"
+
+msgid "Unit-period cells missing"
+msgstr "欠測している単位・期間のセル数"
+
+msgid "Units with gaps"
+msgstr "欠測期間のある単位数"
+
+msgid "Units observed in one period"
+msgstr "1 期間のみ観測された単位数"
+
+msgid "Rows dropped (missing values)"
+msgstr "除外した行数（欠測値）"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid "No"
+msgstr "いいえ"
+
+msgid "No unit has missing periods between its first and last period."
+msgstr "最初と最後の期間の間に欠測期間がある単位はありません。"
+
+msgid "missing period(s)"
+msgstr "欠測期間"
+
+msgid "%d unit(s) have missing periods. The first %d are listed:"
+msgstr "欠測期間のある単位が %d 件あります。先頭 %d 件を示します："
+
+msgid "%d row(s) with a missing value in the unit, time or analysis variables were left out."
+msgstr "単位、時点、分析変数のいずれかに欠測値がある %d 行を除外しました。"
+
+msgid "The panel is unbalanced. Fixed effects and random effects estimators use the available observations."
+msgstr "パネルは非バランス型です。固定効果と変量効果の推定量は利用可能な観測を使います。"
+
+msgid "%d unit(s) are observed in one period only. They contribute nothing to the unit effects."
+msgstr "1 期間のみ観測された単位が %d 件あります。これらは単位効果に寄与しません。"
+
+msgid "Weighted least squares: the weights multiply each squared residual."
+msgstr "重み付き最小二乗法：重みは各二乗残差に掛けられます。"
+
+msgid "Time fixed effects are included (%d dummies); their coefficients are not shown."
+msgstr "時点固定効果を含めています（ダミー %d 個）。その係数は表示しません。"
+
+msgid "Breusch-Pagan LM test: period effects (χ²)"
+msgstr "Breusch-Pagan LM 検定：時点効果（χ²）"
+
+msgid "Breusch-Pagan LM test: unit and period effects (χ²)"
+msgstr "Breusch-Pagan LM 検定：単位効果と時点効果（χ²）"
+
+msgid "Breusch-Pagan LM test: unit effects (χ²)"
+msgstr "Breusch-Pagan LM 検定：単位効果（χ²）"
+
+msgid "Honda test: period effects (z, one-sided)"
+msgstr "Honda 検定：時点効果（z、片側）"
+
+msgid "Honda test: unit and period effects (z, one-sided)"
+msgstr "Honda 検定：単位効果と時点効果（z、片側）"
+
+msgid "Honda test: unit effects (z, one-sided)"
+msgstr "Honda 検定：単位効果（z、片側）"
+
+msgid "Groupwise heteroskedasticity, modified Wald (χ²)"
+msgstr "グループ別の不均一分散、修正 Wald（χ²）"
+
+msgid "Hausman test, classical covariances (χ²)"
+msgstr "Hausman 検定、古典的共分散（χ²）"
+
+msgid "Mundlak robust Hausman test, clustered by unit (χ²)"
+msgstr "Mundlak 頑健 Hausman 検定、単位によるクラスター（χ²）"
+
+msgid "The tests need at least two units."
+msgstr "検定には少なくとも 2 つの単位が必要です。"
+
+msgid "The LM tests use the pooled OLS residuals of %d observations in %d groups."
+msgstr "LM 検定は、%d 件の観測（%d 群）のプール OLS 残差を用います。"
+
+msgid "Modified Wald test (Greene, 2000, as in Stata xttest3): H0 is one error variance for all units. With few periods per unit it tends to reject too often, so read a rejection with care."
+msgstr "修正 Wald 検定（Greene, 2000、Stata の xttest3 と同じ式）：H0 はすべての単位で誤差分散が等しいこと。単位あたりの期間数が少ないと、棄却されやすくなります。"
+
+msgid "Serial correlation: estimated first-order coefficient %.3f against %.3f under the null (%d consecutive pairs)."
+msgstr "系列相関：推定された一次係数は %.3f、帰無仮説の下での値は %.3f（連続する組 %d 組）。"
+
+msgid "The difference of the covariance matrices of the fixed and random effects estimators is not positive definite, so the statistic uses its absolute value (as in plm). Read it with care and rely on the Mundlak test."
+msgstr "固定効果と変量効果の推定量の共分散行列の差が正定値ではないため、統計量は絶対値を用います（plm と同じ）。解釈には注意し、Mundlak 検定を重視してください。"
+
+msgid "H0: the random effects estimator is consistent. The test is robust to heteroskedasticity and serial correlation; it rejects when the unit means of the regressors have non-zero coefficients."
+msgstr "H0：変量効果推定量は一致的である。この検定は不均一分散と系列相関に頑健で、説明変数の単位平均の係数がゼロでないときに棄却されます。"
+
+msgid "Idiosyncratic SD (σν)"
+msgstr "個別誤差の標準偏差（σν）"
+
+msgid "Unit effect SD (σμ)"
+msgstr "単位効果の標準偏差（σμ）"
+
+msgid "Share of variance from unit effects (ρ)"
+msgstr "単位効果が占める分散の割合（ρ）"
+
+msgid "Smallest θ across units"
+msgstr "単位間の最小 θ"
+
+msgid "Largest θ across units"
+msgstr "単位間の最大 θ"
+
+msgid "Random effects needs at least two units."
+msgstr "変量効果には少なくとも 2 つの単位が必要です。"
+
+msgid "Variance components by Wallace-Hussain (quadratic forms of the pooled OLS residuals)."
+msgstr "分散成分は Wallace-Hussain 法（プール OLS 残差の二次形式）で推定しています。"
+
+msgid "Variance components by Swamy-Arora (within and between residuals)."
+msgstr "分散成分は Swamy-Arora 法（組内・組間残差）で推定しています。"
+
+msgid "Units observed in one period are kept: they inform the between variation, which the random effects estimator uses."
+msgstr "1 期間のみ観測された単位は残しています。組間変動に情報を与え、変量効果推定量はこれを使います。"
+
+msgid "The estimated unit-effect variance was negative and is set to zero, so the random effects estimator equals pooled OLS. Compare the Hausman and Mundlak tests with care."
+msgstr "推定された単位効果の分散が負だったため、ゼロとしています。そのため変量効果推定量はプール OLS と一致します。Hausman 検定と Mundlak 検定は慎重に比較してください。"
+
+msgid "The Wald test is the joint test that all slopes are zero; the statistic uses the chosen standard errors."
+msgstr "Wald 検定はすべての傾きがゼロであるという同時検定です。統計量は選択した標準誤差を用います。"
+
+msgid "Wooldridge test, within residuals (F)"
+msgstr "Wooldridge 検定、within 残差（F）"
+
+msgid "Wooldridge test, first-difference residuals as in xtserial (F)"
+msgstr "Wooldridge 検定、xtserial と同じ一階差分残差（F）"
+
+msgid "First-difference form (as Stata xtserial, Drukker 2003): estimated coefficient %.3f against -0.5 under the null (%d consecutive pairs). The within form above uses the within residuals and the null -1/(T-1); the two statistics are different tests of the same hypothesis and need not agree."
+msgstr "一階差分形式（Stata xtserial、Drukker 2003 と同じ）：推定係数は %.3f、帰無仮説の下では -0.5（連続する組 %d 組）。上の within 形式は within 残差と帰無値 -1/(T-1) を用います。両者は同じ仮説の異なる検定で、結果が一致するとは限りません。"
+
+msgid "%d unit(s) observed in one period were dropped (%d row(s)) so that the heteroskedasticity, Wooldridge and Mundlak tests use the same sample. The Breusch-Pagan and Hausman tests use all observations."
+msgstr "異分散・Wooldridge・Mundlak の検定で同じ標本を使うため、1 期間だけ観測された単位 %d 件（%d 行）を除外しました。Breusch-Pagan と Hausman の検定は全観測を使います。"

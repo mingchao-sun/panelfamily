@@ -1,0 +1,66 @@
+name: pdesc
+title: Panel Structure and Variation
+jrs: '1.1'
+items:
+- name: structure
+  title: Panel Structure
+  type: Table
+  rows: 0
+  refs:
+  - panelfamily
+  columns:
+  - name: item
+    title: Item
+    type: text
+  - name: value
+    title: Value
+    type: text
+  clearWith:
+  - unit
+  - time
+  - vars
+- name: variation
+  title: Variation of the Variables
+  type: Table
+  rows: 0
+  refs:
+  - panelfamily
+  columns:
+  - name: variable
+    title: Variable
+    type: text
+  - name: n
+    title: N
+    type: integer
+  - name: mean
+    title: Mean
+    type: number
+  - name: sd
+    title: SD
+    type: number
+  - name: between
+    title: Between SD
+    type: number
+  - name: within
+    title: Within SD
+    type: number
+  - name: min
+    title: Min
+    type: number
+  - name: max
+    title: Max
+    type: number
+  clearWith:
+  - unit
+  - time
+  - vars
+- name: gaps
+  title: Gaps and Single-Period Units
+  type: Html
+  refs:
+  - panelfamily
+  clearWith:
+  - unit
+  - time
+  - vars
+...

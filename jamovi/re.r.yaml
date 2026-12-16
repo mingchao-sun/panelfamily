@@ -1,0 +1,106 @@
+name: re
+title: Random Effects
+jrs: '1.1'
+items:
+- name: model
+  title: Model
+  type: Table
+  rows: 1
+  refs:
+  - panelfamily
+  - wooldridge2010
+  - swamy1972
+  columns:
+  - name: n
+    title: Observations
+    type: integer
+  - name: units
+    title: Units
+    type: integer
+  - name: meanT
+    title: Average periods per unit
+    type: number
+  - name: r2o
+    title: Overall R²
+    type: number
+  - name: wald
+    title: Wald χ²
+    type: number
+  - name: waldDf
+    title: df
+    type: integer
+  - name: waldP
+    title: p
+    type: number
+    format: zto,pvalue
+  - name: sigma
+    title: Residual SD
+    type: number
+  clearWith:
+  - unit
+  - time
+  - dep
+  - covs
+  - se
+  - method
+  - ciWidth
+- name: components
+  title: Variance Components
+  type: Table
+  rows: 0
+  refs:
+  - panelfamily
+  - swamy1972
+  columns:
+  - name: item
+    title: Component
+    type: text
+  - name: value
+    title: Value
+    type: number
+  clearWith:
+  - unit
+  - time
+  - dep
+  - covs
+  - se
+  - ciWidth
+- name: coef
+  title: Coefficients
+  type: Table
+  rows: 0
+  refs:
+  - panelfamily
+  - wooldridge2010
+  - cameron2015
+  columns:
+  - name: term
+    title: Term
+    type: text
+  - name: est
+    title: Estimate
+    type: number
+  - name: se
+    title: SE
+    type: number
+  - name: t
+    title: t
+    type: number
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  - name: lo
+    title: Lower
+    type: number
+  - name: hi
+    title: Upper
+    type: number
+  clearWith:
+  - unit
+  - time
+  - dep
+  - covs
+  - se
+  - ciWidth
+...

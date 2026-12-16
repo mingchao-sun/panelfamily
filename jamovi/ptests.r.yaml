@@ -1,0 +1,64 @@
+name: ptests
+title: Specification Tests
+jrs: '1.1'
+items:
+- name: tests
+  title: Tests
+  type: Table
+  rows: 0
+  refs:
+  - panelfamily
+  - wooldridge2010
+  - breusch1980
+  - mundlak1978
+  - cameron2015
+  columns:
+  - name: test
+    title: Test
+    type: text
+  - name: stat
+    title: Statistic
+    type: number
+  - name: df
+    title: df
+    type: text
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  clearWith:
+  - unit
+  - time
+  - dep
+  - covs
+  - bp
+  - bpEffect
+  - hetero
+  - method
+  - wooldridge
+  - hausman
+  - mundlak
+- name: gammas
+  title: Mundlak Terms (Unit Means of the Regressors)
+  type: Table
+  rows: 0
+  refs:
+  - mundlak1978
+  columns:
+  - name: term
+    title: Term
+    type: text
+  - name: est
+    title: Estimate
+    type: number
+  - name: se
+    title: SE
+    type: number
+  visible: (mundlak)
+  clearWith:
+  - unit
+  - time
+  - dep
+  - covs
+  - mundlak
+...
