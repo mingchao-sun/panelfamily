@@ -6,7 +6,7 @@ Tests on the pooled OLS, fixed effects and random effects residuals, which help 
 
 Open *Data Library > Panel Data Family > Simulated panel (unbalanced)*. Unit `firm`, time `year`, dependent variable `y`, regressors `x1` and `x2`. Default options: all six tests.
 
-Expected: Breusch-Pagan LM 612.8 (p < .001; all 604 rows, as Stata `xttest0`) and Honda 24.71 (p < .001), so unit effects are present; groupwise heteroskedasticity 474.42 with 59 df (p < .001; matches Stata `xttest3` on the same 603 rows, after the single-period unit is dropped; but see the note below on over-rejection); Wooldridge F 0.166 with 1 and 58 df (p = 0.69, no serial correlation); the first-difference form (as Stata `xtserial`) gives F 0.375 with 1 and 58 df (p = 0.54); Hausman χ² 67.02 with 2 df (p < .001; absolute value, as in plm; Stata's default gives -67.00); Mundlak robust Hausman χ² 125.2 with 2 df (p < .001).
+Expected: Breusch-Pagan LM 612.8 (p < .001; all 604 rows, as Stata `xttest0`) and Honda 24.75 (p < .001), so unit effects are present; groupwise heteroskedasticity 474.42 with 59 df (p < .001; matches Stata `xttest3` on the same 603 rows, after the single-period unit is dropped; but see the note below on over-rejection); Wooldridge F 0.166 with 1 and 58 df (p = 0.69, no serial correlation); the first-difference form (as Stata `xtserial`) gives F 0.375 with 1 and 58 df (p = 0.54); Hausman χ² 67.02 with 2 df (p < .001; absolute value, as in plm; Stata's default gives -67.00); Mundlak robust Hausman χ² 125.2 with 2 df (p < .001).
 
 ## Options
 

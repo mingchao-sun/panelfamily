@@ -6,7 +6,7 @@
 
 打开 *Data Library > Panel Data Family > Simulated panel (unbalanced)*。单位 `firm`，时间 `year`，因变量 `y`，解释变量 `x1` 和 `x2`。默认设置下运行全部六项检验。
 
-预期结果：Breusch-Pagan LM 612.8（p < .001；全部 604 行，与 Stata xttest0 一致），Honda 24.71（p < .001），说明存在单位效应。分组异方差 474.42，自由度 59（p < .001；去掉单期单位后的 603 行与 Stata xttest3 一致；该检验在期数较少时容易过度拒绝，见下文）。Wooldridge F 0.166，自由度 1 和 58（p = 0.69，无序列相关）。一阶差分形式（与 Stata xtserial 相同）F 0.375，自由度 1 和 58（p = 0.54）。Hausman χ² 67.02，自由度 2（p < .001；绝对值，与 plm 相同；Stata 默认为 -67.00）。Mundlak 稳健 Hausman χ² 125.2，自由度 2（p < .001）。
+预期结果：Breusch-Pagan LM 612.8（p < .001；全部 604 行，与 Stata xttest0 一致），Honda 24.75（p < .001），说明存在单位效应。分组异方差 474.42，自由度 59（p < .001；去掉单期单位后的 603 行与 Stata xttest3 一致；该检验在期数较少时容易过度拒绝，见下文）。Wooldridge F 0.166，自由度 1 和 58（p = 0.69，无序列相关）。一阶差分形式（与 Stata xtserial 相同）F 0.375，自由度 1 和 58（p = 0.54）。Hausman χ² 67.02，自由度 2（p < .001；绝对值，与 plm 相同；Stata 默认为 -67.00）。Mundlak 稳健 Hausman χ² 125.2，自由度 2（p < .001）。
 
 ## 选项
 

@@ -17,6 +17,6 @@ Expected (Swamy-Arora, clustered by unit): `x1` 0.565 (s.e. 0.028), `x2` -0.349 
 ## Reading the results
 
 - *Unit effect SD* and *Idiosyncratic SD* are the estimated variance components. ρ is the share of the variance due to the unit effects.
-- θ close to 1 means the model is close to pooled OLS for that unit; close to 0 means close to fixed effects.
+- θ close to 0 means the model is close to pooled OLS for that unit; close to 1 means close to fixed effects.
 - If the estimated unit-effect variance is negative it is set to zero and the random effects estimator equals pooled OLS. The note says so.
 - Units observed in one period are kept here: they inform the between variation that random effects uses.

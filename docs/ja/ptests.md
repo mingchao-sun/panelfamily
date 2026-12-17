@@ -6,7 +6,7 @@
 
 *Data Library > Panel Data Family > Simulated panel (unbalanced)* を開きます。単位 `firm`、時点 `year`、従属変数 `y`、説明変数 `x1` と `x2`。既定の設定では 6 つの検定すべてを実行します。
 
-期待される結果：Breusch-Pagan LM 612.8（p < .001。全 604 行、Stata の xttest0 と同じ）、Honda 24.71（p < .001）。単位効果が存在します。群別の不均一分散 474.42、自由度 59（p < .001。単一期の単位を除いた 603 行で Stata の xttest3 と一致します。下の注意を参照してください）。Wooldridge の F 0.166、自由度 1 と 58（p = 0.69、系列相関なし）。一階差分形式（Stata の xtserial と同じ）は F 0.375、自由度 1 と 58（p = 0.54）。Hausman χ² 67.02、自由度 2（p < .001。絶対値、plm と同じ。Stata の既定は -67.00）。Mundlak 頑健 Hausman χ² 125.2、自由度 2（p < .001）。
+期待される結果：Breusch-Pagan LM 612.8（p < .001。全 604 行、Stata の xttest0 と同じ）、Honda 24.75（p < .001）。単位効果が存在します。群別の不均一分散 474.42、自由度 59（p < .001。単一期の単位を除いた 603 行で Stata の xttest3 と一致します。下の注意を参照してください）。Wooldridge の F 0.166、自由度 1 と 58（p = 0.69、系列相関なし）。一階差分形式（Stata の xtserial と同じ）は F 0.375、自由度 1 と 58（p = 0.54）。Hausman χ² 67.02、自由度 2（p < .001。絶対値、plm と同じ。Stata の既定は -67.00）。Mundlak 頑健 Hausman χ² 125.2、自由度 2（p < .001）。
 
 ## オプション
 
